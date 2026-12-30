@@ -1,0 +1,154 @@
+{
+  "canvas": "1920x1080, positions as a share of the screen",
+  "elements": [
+    {
+      "id": "tacho",
+      "x": 0.799,
+      "y": 0.7557,
+      "scale": 0.491,
+      "panelOpacity": 0.65,
+      "boxWidth": null,
+      "boxHeight": null,
+      "text": {},
+      "group": "g1798622615864",
+      "visible": true
+    },
+    {
+      "id": "speed",
+      "x": 0.849,
+      "y": 0.9443,
+      "scale": 0.491,
+      "panelOpacity": 0.65,
+      "boxWidth": 236,
+      "boxHeight": 102,
+      "text": {},
+      "group": "g1798622615864",
+      "visible": true
+    },
+    {
+      "id": "boost",
+      "x": 0.7223,
+      "y": 0.7638,
+      "scale": 0.491,
+      "panelOpacity": 0.65,
+      "boxWidth": null,
+      "boxHeight": null,
+      "text": {},
+      "group": "g1798622615864",
+      "visible": true
+    },
+    {
+      "id": "pts",
+      "x": 0.8864,
+      "y": 0.7009,
+      "scale": 0.493,
+      "panelOpacity": 0.65,
+      "boxWidth": null,
+      "boxHeight": null,
+      "text": {},
+      "group": "g1798622615864",
+      "visible": true
+    },
+    {
+      "id": "mult",
+      "x": 0.7223,
+      "y": 0.8343,
+      "scale": 0.491,
+      "panelOpacity": 0.65,
+      "boxWidth": null,
+      "boxHeight": null,
+      "text": {},
+      "group": "g1798622615864",
+      "visible": true
+    },
+    {
+      "id": "combo",
+      "x": 0.7223,
+      "y": 0.905,
+      "scale": 0.491,
+      "panelOpacity": 0.65,
+      "boxWidth": null,
+      "boxHeight": null,
+      "text": {},
+      "group": "g1798622615864",
+      "visible": true
+    },
+    {
+      "id": "angle",
+      "x": 0.9176,
+      "y": 0.7638,
+      "scale": 0.491,
+      "panelOpacity": 0.65,
+      "boxWidth": null,
+      "boxHeight": null,
+      "text": {},
+      "group": "g1798622615864",
+      "visible": true
+    },
+    {
+      "id": "ahead",
+      "x": 0.9176,
+      "y": 0.8343,
+      "scale": 0.491,
+      "panelOpacity": 0.65,
+      "boxWidth": null,
+      "boxHeight": null,
+      "text": {},
+      "group": "g1798622615864",
+      "visible": true
+    },
+    {
+      "id": "behind",
+      "x": 0.9176,
+      "y": 0.905,
+      "scale": 0.491,
+      "panelOpacity": 0.65,
+      "boxWidth": null,
+      "boxHeight": null,
+      "text": {},
+      "group": "g1798622615864",
+      "visible": true
+    },
+    {
+      "id": "upnext",
+      "x": 0.0064,
+      "y": 0.5162,
+      "scale": 1.19,
+      "panelOpacity": 0.65,
+      "boxWidth": null,
+      "boxHeight": null,
+      "text": {},
+      "group": null,
+      "visible": true
+    },
+    {
+      "id": "crowd",
+      "x": 0.0064,
+      "y": 0.7638,
+      "scale": 1.11,
+      "panelOpacity": 0.65,
+      "boxWidth": null,
+      "boxHeight": null,
+      "text": {},
+      "group": null,
+      "visible": true
+    },
+    {
+      "id": "clock",
+      "x": 0.7223,
+      "y": 0.7009,
+      "scale": 0.43,
+      "panelOpacity": 1,
+      "boxWidth": 589,
+      "boxHeight": null,
+      "text": {
+        "v": [
+          -190,
+          8
+        ]
+      },
+      "group": null,
+      "visible": true
+    }
+  ]
+}
